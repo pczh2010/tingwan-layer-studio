@@ -1,0 +1,277 @@
+[
+ {
+  "group": "01_Back_Hair_and_Tail",
+  "name": "tail_wing_back",
+  "visible": true,
+  "bbox": [
+   912,
+   839,
+   1193,
+   1354
+  ]
+ },
+ {
+  "group": "01_Back_Hair_and_Tail",
+  "name": "head_back_base",
+  "visible": true,
+  "bbox": [
+   407,
+   73,
+   1173,
+   736
+  ]
+ },
+ {
+  "group": "02_Lower_Body",
+  "name": "body_base",
+  "visible": true,
+  "bbox": [
+   424,
+   604,
+   1193,
+   1560
+  ]
+ },
+ {
+  "group": "02_Lower_Body",
+  "name": "socks",
+  "visible": false,
+  "bbox": [
+   673,
+   1260,
+   933,
+   1500
+  ]
+ },
+ {
+  "group": "02_Lower_Body",
+  "name": "shoes",
+  "visible": false,
+  "bbox": [
+   633,
+   1400,
+   973,
+   1600
+  ]
+ },
+ {
+  "group": "02_Lower_Body",
+  "name": "shorts",
+  "visible": false,
+  "bbox": [
+   563,
+   1140,
+   1043,
+   1360
+  ]
+ },
+ {
+  "group": "03_Upper_Body",
+  "name": "dress",
+  "visible": false,
+  "bbox": [
+   443,
+   680,
+   1163,
+   1280
+  ]
+ },
+ {
+  "group": "03_Upper_Body",
+  "name": "coat",
+  "visible": false,
+  "bbox": [
+   443,
+   660,
+   1163,
+   1260
+  ]
+ },
+ {
+  "group": "03_Upper_Body",
+  "name": "paw_gloves",
+  "visible": false,
+  "bbox": [
+   493,
+   900,
+   713,
+   1200
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "face_base",
+  "visible": true,
+  "bbox": [
+   517,
+   354,
+   1029,
+   726
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "eyewhite_L",
+  "visible": true,
+  "bbox": [
+   576,
+   443,
+   750,
+   612
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "iris_L",
+  "visible": true,
+  "bbox": [
+   597,
+   470,
+   718,
+   608
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "eyelash_L",
+  "visible": true,
+  "bbox": [
+   576,
+   443,
+   750,
+   612
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "eyewhite_R",
+  "visible": true,
+  "bbox": [
+   781,
+   433,
+   960,
+   602
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "iris_R",
+  "visible": true,
+  "bbox": [
+   814,
+   433,
+   930,
+   594
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "eyelash_R",
+  "visible": true,
+  "bbox": [
+   781,
+   433,
+   960,
+   602
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "mouth_closed",
+  "visible": true,
+  "bbox": [
+   708,
+   555,
+   833,
+   665
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "mouth_open",
+  "visible": false,
+  "bbox": [
+   700,
+   552,
+   852,
+   684
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "eye_closed_L",
+  "visible": false,
+  "bbox": [
+   555,
+   457,
+   772,
+   599
+  ]
+ },
+ {
+  "group": "04_Head_and_Face",
+  "name": "eye_closed_R",
+  "visible": false,
+  "bbox": [
+   765,
+   447,
+   982,
+   589
+  ]
+ },
+ {
+  "group": "05_Front_Hair_and_Accessories",
+  "name": "front_bangs",
+  "visible": true,
+  "bbox": [
+   410,
+   129,
+   1172,
+   521
+  ]
+ },
+ {
+  "group": "05_Front_Hair_and_Accessories",
+  "name": "ahoge_and_feather_ears",
+  "visible": true,
+  "bbox": [
+   413,
+   73,
+   1088,
+   341
+  ]
+ },
+ {
+  "group": "05_Front_Hair_and_Accessories",
+  "name": "blue_strand",
+  "visible": true,
+  "bbox": [
+   874,
+   442,
+   1033,
+   761
+  ]
+ },
+ {
+  "group": "05_Front_Hair_and_Accessories",
+  "name": "glasses_on_forehead",
+  "visible": false,
+  "bbox": [
+   533,
+   240,
+   973,
+   440
+  ]
+ },
+ {
+  "group": "05_Front_Hair_and_Accessories",
+  "name": "hairpin_infinity",
+  "visible": false,
+  "bbox": [
+   873,
+   260,
+   1113,
+   400
+  ]
+ }
+]
